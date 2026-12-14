@@ -1,7 +1,7 @@
 {
   "title": "RUSLE-Santa-LaBalsa: code and data for 'Formulation uncertainty, paraglacial terrain and mining legacies in water erosion of a deglaciating high-Andean basin'",
   "upload_type": "software",
-  "description": "Google Earth Engine notebook and scripts, permutation tests (basin, block displacement and elevation-slope stratified), independent validation of annual RUSLE (computed at 30 m in Earth Engine) against measured suspended-sediment loads at Santa station 2002-2009 (Morera, 2010), connectivity-based sediment delivery ratio, Monte Carlo uncertainty analysis, outlet load reconstruction at La Balsa 1975-1980 (Egenor, 1999; Cañón del Pato EIA, 1997), exported layers and compiled public monitoring data (ANA 2013, 2016) for the Santa River basin upstream of La Balsa, Peru. Version 1.1 accompanies the revised manuscript.",
+  "description": "Google Earth Engine notebook and scripts, permutation tests (basin, block displacement and elevation-slope stratified), independent validation of annual RUSLE (computed at 30 m in Earth Engine) against measured suspended-sediment loads at Santa station 2002-2009 (Morera, 2010), connectivity-based sediment delivery ratio, Monte Carlo uncertainty analysis, outlet load reconstruction at La Balsa 1975-1980 (Egenor, 1999; Cañón del Pato EIA, 1997), exported layers and compiled public monitoring data (ANA 2013, 2016) for the Santa River basin upstream of La Balsa, Peru. Version 1.2 accompanies revision 1 of the manuscript (EJRH-D-26-05500R1, December 2026) and adds the Monte Carlo partition of yield uncertainty into formulation, parameter and input-data components, the bootstrap and leave-one-out analysis of the yield-erosivity exponent, and the study-design flowchart.",
   "creators": [
     {
       "name": "Jesús Aranda, Diego Roy",
@@ -17,8 +17,12 @@
     "Santa River",
     "Peru",
     "sediment delivery ratio",
-    "model validation"
+    "model validation",
+    "uncertainty partition",
+    "bootstrap"
   ],
   "license": "MIT",
-  "access_right": "open"
+  "access_right": "open",
+  "version": "1.2.0",
+  "publication_date": "2026-12-14"
 }
